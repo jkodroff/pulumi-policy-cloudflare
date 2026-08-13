@@ -1,0 +1,15 @@
+{
+    "name": "pulumi-policy-cloudflare",
+    "version": "0.1.0",
+    "scripts": {
+        "build": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@pulumi/cloudflare": "^6.19.0",
+        "@pulumi/policy": "^1.21.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.13.14",
+        "typescript": "^5.8.2"
+    }
+}
