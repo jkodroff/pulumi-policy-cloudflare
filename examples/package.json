@@ -1,0 +1,12 @@
+{
+    "name": "policy-cloudflare-example",
+    "version": "0.1.0",
+    "dependencies": {
+        "@pulumi/cloudflare": "^6.19.0",
+        "@pulumi/pulumi": "^3.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.13.14",
+        "typescript": "^5.8.2"
+    }
+}

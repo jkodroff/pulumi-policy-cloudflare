@@ -1,0 +1,3 @@
+name: policy-cloudflare-example
+runtime: nodejs
+description: Minimal Cloudflare program for exercising the pulumi-policy-cloudflare policy pack.
